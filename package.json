@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@webtorrent/semantic-release-config": "1.0.11",
-    "cross-spawn": "7.0.3",
+    "cross-spawn": "7.1.2",
     "semantic-release": "25.0.9",
     "standard": "*",
     "tape": "5.11.0",
